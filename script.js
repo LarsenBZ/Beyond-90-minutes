@@ -234,7 +234,12 @@ Real Madrid was not able to find their game, as stated by Mourinho after the gam
 
 2nd half: BEST HALF OF The Second Mourinho Era
 
-Literally such a different team it felt, and it was. Mourinho Changed Militao and Rudiger for Huijsen and Konate, and Bellingham for Tchouameni at the start of the second half. Real Madrid now could hold the ball for longer and actually do something with it. In the 49th minute minute Real Madrid would score with a really nice shot by Valverde. I'm rewatching the clip right now...There is NO MIDFIELDER like Jude Bellingham he is the best in the world without discussion. The volley he scores in the 60th minute nobody scores that it's insane how he even attempts it, 2 kick ups and a beautiful volley just WOW. From this point it felt as a controlled game from Real Madrid. Mbappe would score the 3-1 through a pass by Arda Guler who makes the most out of the bad pass by the PSV defender, Mbappe scores the goal he has to score as a striker and really good for him. In the 84th minute Brahim finds Mbappe running on the space, Mbappe out out paces the PSV center back and dribbles past the goalkeeper to score. 4-1 now, but number 7 needed his goal too. 87th minute, Bellingham finds Vinicius who headers the ball correctly to position himself towards the goal, and he gets his goal which hopefully leads to many more in the future. Amazing from Bellingham, completely changed the game. Mourinho probably now sees how both Bellingham and Arda Guler surprisingly both need to be in the starting XI for Champions League/other important games. Mbappe and Bellingham should have their spot secured, and in my opinion Arda Guler should too, but he might not and then it's between Diomande or Vinicius. Hierarchy wise Mourinho will most likely choose Vinicius. No matter what Mourinho has made Real Madrid a better team compared to last season, and hopefully the positive streak of games translates to titles. Real Madrid are currently first in  the Champions League table. Real Madrid can only draw 1 game out of the remaining games to secure 2nd place which would secure a knockout stage with all 2nd legs at the Bernabeu. The main threat right now is, injuries which can happen at any point and  hurt a team badly as seen by Bayern and PSG, losing games in a dumb way in La Liga which hurt rhythm and ultimately lose the team the league. The next starting XI will show a lot from Mourinho and his plans.`
+Literally such a different team it felt, and it was. Mourinho Changed Militao and Rudiger for Huijsen and Konate, and Bellingham for Tchouameni at the start of the second half. Real Madrid now could hold the ball for longer and actually do something with it. In the 49th minute minute Real Madrid would score with a really nice shot by Valverde. I'm rewatching the clip right now...There is NO MIDFIELDER like Jude Bellingham he is the best in the world without discussion. The volley he scores in the 60th minute nobody scores that it's insane how he even attempts it, 2 kick ups and a beautiful volley just WOW. From this point it felt as a controlled game from Real Madrid. Mbappe would score the 3-1 through a pass by Arda Guler who makes the most out of the bad pass by the PSV defender, Mbappe scores the goal he has to score as a striker and really good for him. In the 84th minute Brahim finds Mbappe running on the space, Mbappe out out paces the PSV center back and dribbles past the goalkeeper to score. 4-1 now, but number 7 needed his goal too. 87th minute, Bellingham finds Vinicius who headers the ball correctly to position himself towards the goal, and he gets his goal which hopefully leads to many more in the future. Amazing from Bellingham, completely changed the game. Mourinho probably now sees how both Bellingham and Arda Guler surprisingly both need to be in the starting XI for Champions League/other important games. Mbappe and Bellingham should have their spot secured, and in my opinion Arda Guler should too, but he might not and then it's between Diomande or Vinicius. Hierarchy wise Mourinho will most likely choose Vinicius. No matter what Mourinho has made Real Madrid a better team compared to last season, and hopefully the positive streak of games translates to titles. Real Madrid are currently first in  the Champions League table. Real Madrid can only draw 1 game out of the remaining games to secure 2nd place which would secure a knockout stage with all 2nd legs at the Bernabeu. The main threat right now is, injuries which can happen at any point and  hurt a team badly as seen by Bayern and PSG, losing games in a dumb way in La Liga which hurt rhythm and ultimately lose the team the league. The next starting XI will show a lot from Mourinho and his plans.`,
+
+    // Real Madrid 1-2 Alavés, La Liga Matchday 14, Nov 28 2026 (Bernabéu)
+    "rm-alaves-2026-11-28": `Real Madrid 1-2 Alaves
+La Liga Round 14
+I don't understand the reason for Brahim starting besides something being in his contract/rotations which can be understandable. Really poor performance by Huijsen as he is part of the cause for both goals especially the first one. Arda plays much better when he is able to create rather keeping possession, but still a good performance from him. Tchouameni with a poor performance. Vinicius played bad, he was even moved to the right when Diomande was on the pitch. Mbappe played bad besides when he scored. Espi is seen as the savior but, when he doesn't get that many chances besides the header on the post, which maybe if he had more minutes. Endrick did not play and Mourinho still wants to keep him instead of loaning him, I don't understand why Brahim plays over him. Overall, Real Madrid is like a coin you flip it and win with 3-4 goals, or flip it and lose points or barely win. It has been this way for 3 seasons which means you will not win the league. Right now Barcelona is 6 points away even with winning El Clasico. Real Madrid doesn't depend on itself anymore to win the league which is clearly not good. The fix in my opinion even though I love Vinicius is to sell him, maybe even offer him to PSG because Mbappe and Vinicius can't play together on the same team. Very rarely will both of them succeed and Real Madrid has suffered from it the past 2 seasons with 0 trophies. Alaves may seem like a small obstacle but every point matters against Barcelona. Anytime they get scored on in the league they win by 4-5 goals (27 more goals scored compared to Real Madrid.) They don't drop points and if you do it's impossible as they will take the advantage. Overall, I think that especially for these low block teams, remove either Vinicius or Mbappe (and it should be Vini) who cause a lot of spaces for teams to counter attack. Also Huijsen has to learn from his mistakes, in the first goal you can't pass the ball while falling it's unacceptable. The red card from Bellingham is him searching for a last resort, clear dive and a red card for the second yellow. Now without Bellingham it will be even more difficult in attack. What Vini and Mbappe do when they are on the wing is that they do a cross, and there is never anyone there unless it's Bellingham. Vini is not going to run in there, and Mbappe as the striker stays outside of the box for a shot instead of looking for the tap in. All those crosses lead to nothing unless Bellingham or Espi try and Espi doesn't get minutes.`
 };
 
 /* ---- REAL MADRID MATCH PHOTOS (manually maintained, one per match) -------
@@ -270,7 +275,8 @@ const RM_MATCH_PHOTOS = {
     "rm-aek-2026-11-04": "images/real-madrid-vs-aek.webp",
     "rm-valencia-2026-11-07": "images/valencia-vs-real-madrid.webp",
     "rm-celta-2026-11-21": "images/espi-vs-celta.webp",
-    "rm-psv-2026-11-24": "images/bellingham-vs-psv.webp"
+    "rm-psv-2026-11-24": "images/bellingham-vs-psv.webp",
+    "rm-alaves-2026-11-28": "images/real-madrid-vs-alaves.webp"
 };
 
 /* ---- REAL MADRID PLAYER PHOTOS (manually maintained, add once per player) ---
@@ -909,6 +915,42 @@ const RM_MATCH_LINEUPS = {
             { name: "Dumfries", number: 24 },
             { name: "Thiago", number: 27 }
         ]
+    },
+
+    // Real Madrid 1-2 Alavés, La Liga Matchday 14, Nov 28 2026. XI per the EFE/Europa Press match sheet (Courtois; Valverde, Konaté, Huijsen,
+    // Cucurella; Tchouaméni, Güler, Brahim, Bellingham, Vinícius; Mbappé). Pivot = Tchouaméni + Güler (Güler dropped deeper, per the match
+    // report), Brahim on the right flank (Foot Mercato), Vinícius left, Bellingham central. Subs: Bernardo Silva for Tchouaméni and Diomandé
+    // for Brahim at half-time (46'), Espí for Güler (60'). Bench = the official 23-man squad list on realmadrid.com minus the XI
+    // (Endrick injured — adductor; Trent, Asencio and Rodrygo not in the squad). Mendy's number (23) is from memory, not the squad list.
+    "rm-alaves-2026-11-28": {
+        formation: "4-2-3-1",
+        players: [
+            { name: "Courtois", number: 1, posClass: "pos-gk" },
+            { name: "Cucurella", number: 17, posClass: "pos-lb" },
+            { name: "Huijsen", number: 4, posClass: "pos-lcb" },
+            { name: "Konaté", number: 16, posClass: "pos-rcb" },
+            { name: "Valverde", number: 8, posClass: "pos-rb" },
+            { name: "Güler", number: 15, posClass: "pos-ldm" },
+            { name: "Tchouaméni", number: 14, posClass: "pos-rdm" },
+            { name: "Vinícius Jr", number: 7, posClass: "pos-lw" },
+            { name: "Bellingham", number: 5, posClass: "pos-cam" },
+            { name: "Brahim Díaz", number: 21, posClass: "pos-rw" },
+            { name: "Mbappé", number: 10, posClass: "pos-st" }
+        ],
+        bench: [
+            { name: "Lunin", number: 13 },
+            { name: "Mestre", number: 26 },
+            { name: "Militão", number: 3 },
+            { name: "Camavinga", number: 6 },
+            { name: "Carreras", number: 18 },
+            { name: "Carlos Espí", number: 19 },
+            { name: "Bernardo Silva", number: 20 },
+            { name: "Rüdiger", number: 22 },
+            { name: "Mendy", number: 23 },
+            { name: "Dumfries", number: 24 },
+            { name: "Diomandé", number: 25 },
+            { name: "Thiago", number: 27 }
+        ]
     }
 };
 
@@ -1169,6 +1211,20 @@ const RM_MATCH_INFO = {
             { minute: "84'", type: "goal", team: "rm", player: "Mbappé" },
             { minute: "87'", type: "goal", team: "rm", player: "Vinícius Jr" }
         ]
+    },
+    // Real Madrid 1-2 Alavés, La Liga Matchday 14, Nov 28 2026, Bernabéu (21:00 CET = 20:00 UTC).
+    // Scorers per EFE/Europa Press (Pérez's goal is 60' in EFE's goal list, 61' in the match sheet and Foot Mercato — used 61').
+    // Bellingham was booked at 75' and sent off at 89' (second yellow, for simulation after VAR cancelled a penalty).
+    "rm-alaves-2026-11-28": {
+        opponent: "Alavés", isHome: true, rmScore: 1, oppScore: 2,
+        matchday: 14, venue: "Santiago Bernabéu, Madrid",
+        rawDate: "2026-11-28T20:00:00Z",
+        events: [
+            { minute: "22'", type: "goal", team: "opp", player: "Toni Martínez" },
+            { minute: "61'", type: "goal", team: "opp", player: "Ángel Pérez" },
+            { minute: "69'", type: "goal", team: "rm", player: "Mbappé" },
+            { minute: "89'", type: "red", team: "rm", player: "Bellingham" }
+        ]
     }
 };
 
@@ -1188,9 +1244,9 @@ const RM_MATCH_INFO = {
    that's usually the easiest source). New scorer? Add a new line.
    ---------------------------------------------------------------------- */
 const RM_SQUAD_STATS = [
-    // Updated through Real Madrid 5-1 PSV (Nov 24 2026). All competitions. Cross-checked against SoccerNews (La Liga, Nov 26) and UEFA.com (UCL, Nov 25).
-    { player: "Kylian Mbappé", pos: "FW", goals: 19, assists: 4 }, // UCL: Inter (14'), Roma (25'), Leipzig (83'), AEK (78'), PSV x2 (64', 84'). La Liga: Sociedad x3, Málaga, Rayo x2 (14' pen, 90+1'), Elche (33'), Sevilla x2 (37', 63' pen), Barcelona x2 (41', 87'), Racing (11' pen), Valencia (75'). Assists: 3 in La Liga per SoccerNews (incl. Espí's winner at Elche, Bellingham's equalizer vs Celta) + Güler's goal vs Leipzig in the UCL
-    { player: "Jude Bellingham", pos: "MF", goals: 7, assists: 4 }, // Espanyol, Málaga, Rayo (35'), Racing (21'), AEK (32', backheel), Celta (66'), PSV (60', volley); assists: 3 in La Liga per SoccerNews (incl. the heel pass for Mbappé's 37' vs Sevilla) + the pass for Vinícius' goal vs PSV (87')
+    // Updated through Real Madrid 1-2 Alavés (Nov 28 2026). All competitions. Cross-checked against SoccerNews (La Liga, Nov 26) and UEFA.com (UCL, Nov 25); Alavés bumps added by hand from the match reports.
+    { player: "Kylian Mbappé", pos: "FW", goals: 20, assists: 4 }, // UCL: Inter (14'), Roma (25'), Leipzig (83'), AEK (78'), PSV x2 (64', 84'). La Liga: Sociedad x3, Málaga, Rayo x2 (14' pen, 90+1'), Elche (33'), Sevilla x2 (37', 63' pen), Barcelona x2 (41', 87'), Racing (11' pen), Valencia (75'), Alavés (69', his 14th in La Liga). Assists: 3 in La Liga per SoccerNews (incl. Espí's winner at Elche, Bellingham's equalizer vs Celta) + Güler's goal vs Leipzig in the UCL
+    { player: "Jude Bellingham", pos: "MF", goals: 7, assists: 5 }, // Espanyol, Málaga, Rayo (35'), Racing (21'), AEK (32', backheel), Celta (66'), PSV (60', volley); assists: 3 in La Liga per SoccerNews (incl. the heel pass for Mbappé's 37' vs Sevilla) + the pass for Vinícius' goal vs PSV (87') + the lay-off for Mbappé's 69' goal vs Alavés
     { player: "Arda Güler", pos: "MF", goals: 4, assists: 9 }, // goals vs Málaga, Sevilla (30'), Leipzig (52'), Valencia (36'); assists vs Espanyol, Rayo (Mbappé's 4th), two corners at Roma (Endrick 85', Rüdiger 90'), Bellingham at Racing (21'), Mbappé at Valencia (75'), then Valverde (49') and Mbappé (64') vs PSV. 4 in La Liga per SoccerNews + 5 in the UCL per UEFA (Roma x2, PSV x2 and one more, probably Leipzig's 43' rebound goal) = 9
     { player: "Yan Diomandé", pos: "FW", goals: 4, assists: 4 }, // goals vs Villarreal (62'), Sevilla (82'), Leipzig (87'), Racing (36', volley); assists: Mbappé at Elche (33') and Roma (25'), Güler vs Sevilla (30'), Mbappé vs Leipzig (83')
     { player: "Carlos Espí", pos: "FW", goals: 4, assists: 0 }, // Espanyol (90'), Elche (90+1'), Roma (83'), Celta (85' winner)
