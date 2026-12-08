@@ -239,7 +239,17 @@ Literally such a different team it felt, and it was. Mourinho Changed Militao an
     // Real Madrid 1-2 Alavés, La Liga Matchday 14, Nov 28 2026 (Bernabéu)
     "rm-alaves-2026-11-28": `Real Madrid 1-2 Alaves
 La Liga Round 14
-I don't understand the reason for Brahim starting besides something being in his contract/rotations which can be understandable. Really poor performance by Huijsen as he is part of the cause for both goals especially the first one. Arda plays much better when he is able to create rather keeping possession, but still a good performance from him. Tchouameni with a poor performance. Vinicius played bad, he was even moved to the right when Diomande was on the pitch. Mbappe played bad besides when he scored. Espi is seen as the savior but, when he doesn't get that many chances besides the header on the post, which maybe if he had more minutes. Endrick did not play and Mourinho still wants to keep him instead of loaning him, I don't understand why Brahim plays over him. Overall, Real Madrid is like a coin you flip it and win with 3-4 goals, or flip it and lose points or barely win. It has been this way for 3 seasons which means you will not win the league. Right now Barcelona is 6 points away even with winning El Clasico. Real Madrid doesn't depend on itself anymore to win the league which is clearly not good. The fix in my opinion even though I love Vinicius is to sell him, maybe even offer him to PSG because Mbappe and Vinicius can't play together on the same team. Very rarely will both of them succeed and Real Madrid has suffered from it the past 2 seasons with 0 trophies. Alaves may seem like a small obstacle but every point matters against Barcelona. Anytime they get scored on in the league they win by 4-5 goals (27 more goals scored compared to Real Madrid.) They don't drop points and if you do it's impossible as they will take the advantage. Overall, I think that especially for these low block teams, remove either Vinicius or Mbappe (and it should be Vini) who cause a lot of spaces for teams to counter attack. Also Huijsen has to learn from his mistakes, in the first goal you can't pass the ball while falling it's unacceptable. The red card from Bellingham is him searching for a last resort, clear dive and a red card for the second yellow. Now without Bellingham it will be even more difficult in attack. What Vini and Mbappe do when they are on the wing is that they do a cross, and there is never anyone there unless it's Bellingham. Vini is not going to run in there, and Mbappe as the striker stays outside of the box for a shot instead of looking for the tap in. All those crosses lead to nothing unless Bellingham or Espi try and Espi doesn't get minutes.`
+I don't understand the reason for Brahim starting besides something being in his contract/rotations which can be understandable. Really poor performance by Huijsen as he is part of the cause for both goals especially the first one. Arda plays much better when he is able to create rather keeping possession, but still a good performance from him. Tchouameni with a poor performance. Vinicius played bad, he was even moved to the right when Diomande was on the pitch. Mbappe played bad besides when he scored. Espi is seen as the savior but, when he doesn't get that many chances besides the header on the post, which maybe if he had more minutes. Endrick did not play and Mourinho still wants to keep him instead of loaning him, I don't understand why Brahim plays over him. Overall, Real Madrid is like a coin you flip it and win with 3-4 goals, or flip it and lose points or barely win. It has been this way for 3 seasons which means you will not win the league. Right now Barcelona is 6 points away even with winning El Clasico. Real Madrid doesn't depend on itself anymore to win the league which is clearly not good. The fix in my opinion even though I love Vinicius is to sell him, maybe even offer him to PSG because Mbappe and Vinicius can't play together on the same team. Very rarely will both of them succeed and Real Madrid has suffered from it the past 2 seasons with 0 trophies. Alaves may seem like a small obstacle but every point matters against Barcelona. Anytime they get scored on in the league they win by 4-5 goals (27 more goals scored compared to Real Madrid.) They don't drop points and if you do it's impossible as they will take the advantage. Overall, I think that especially for these low block teams, remove either Vinicius or Mbappe (and it should be Vini) who cause a lot of spaces for teams to counter attack. Also Huijsen has to learn from his mistakes, in the first goal you can't pass the ball while falling it's unacceptable. The red card from Bellingham is him searching for a last resort, clear dive and a red card for the second yellow. Now without Bellingham it will be even more difficult in attack. What Vini and Mbappe do when they are on the wing is that they do a cross, and there is never anyone there unless it's Bellingham. Vini is not going to run in there, and Mbappe as the striker stays outside of the box for a shot instead of looking for the tap in. All those crosses lead to nothing unless Bellingham or Espi try and Espi doesn't get minutes.`,
+
+    // Real Sociedad 0-4 Real Madrid, La Liga Matchday 23 (played early, Wed Dec 2 2026, Anoeta)
+    "rm-sociedad-2026-12-02": `Real Sociedad 0-4 Real Madrid
+La Liga Round 23 (due to super cup game)
+A bit of the same again. A poorly played 1st half not because Real Madrid played bad just because there was no goal. It happens more and more often for Real Madrid to not score in the 1st half and comeback stronger in the second, but what happens if the strong second half doesn't happen? Personally I never liked the idea formed during 21/22 and 23/24 to comeback because even though it's exciting it's also not beneficial to have to comeback in the first place. Then Real Madrid find a goal through Camavinga who played nicely this game. Then from there all of the goals happen since the opposing team is forced to attack instead of using a low block which opens for more goals for Real Madrid. Lastly, what a gem Arda Guler is, he is unlucky that he is the sub of the best in his position if not he likely starts as a attacking midfielder in any team in the world.`,
+
+    // Athletic Club 1-1 Real Madrid, La Liga Matchday 15, Dec 6 2026 (San Mamés)
+    "rm-athletic-2026-12-06": `Athletic Club 1-1 Real Madrid
+La Liga Round 15
+THE LEAGUE IS OVER IN DECEMBER... Real Madrid have lost the league in December to Barcelona. Real Madrid are currently 8 points away from Barcelona which means that Barcelona would have to lose 3 times and Real Madrid win all of the rest of league games to win the league. Real Madrid only play Barcelona once more, which means the league isn't on Real Madrid's hands anymore. The worse thing is that it's way more likely for Real Madrid to drop points again than for Barca in the next 10 games. It's really difficult to compete against them it's the truth, they may even go behind one or 2 goals and score 4-5 goals to win a game. Really bad red card by Tchouameni no point at all. Vini, please leave. I love you, but you have to leave Vinicius and Mbappe in the same squad DOES NOT WORK. You need a "STRIKER" like Benzema or a killer striker for crosses. Anytime either Vini or any player crosses the ball low there is nobody there and unless it's Bellingham nobody for high one either. Now you have to stick to Mbappe. Another thing Mbappe and Espi play at the same time to score one more goal for the win. Why is "ESPI" playing on the left???? Dude is the slowest guy ever on the run, why is Mbappe not on the left and Espi playing for headers in the middle??? Like what is Mbappe doing. Madridistas ask for Haaland (due to the charges presented against Man City) what is he going to play left wing also? Like I understand that Mbappe sees himself strictly as a striker, but why force it when it makes way more sense to play on the left.`
 };
 
 /* ---- REAL MADRID MATCH PHOTOS (manually maintained, one per match) -------
@@ -276,7 +286,9 @@ const RM_MATCH_PHOTOS = {
     "rm-valencia-2026-11-07": "images/valencia-vs-real-madrid.webp",
     "rm-celta-2026-11-21": "images/espi-vs-celta.webp",
     "rm-psv-2026-11-24": "images/bellingham-vs-psv.webp",
-    "rm-alaves-2026-11-28": "images/real-madrid-vs-alaves.webp"
+    "rm-alaves-2026-11-28": "images/real-madrid-vs-alaves.webp",
+    "rm-sociedad-2026-12-02": "images/guler-vs-real-sociedad.webp",
+    "rm-athletic-2026-12-06": "images/huijsen-vs-athletic.webp"
 };
 
 /* ---- REAL MADRID PLAYER PHOTOS (manually maintained, add once per player) ---
@@ -951,6 +963,75 @@ const RM_MATCH_LINEUPS = {
             { name: "Diomandé", number: 25 },
             { name: "Thiago", number: 27 }
         ]
+    },
+
+    // Real Sociedad 0-4 Real Madrid, La Liga Matchday 23 (played early), Dec 2 2026, Anoeta. XI + bench = realmadrid.com "Onces iniciales" page
+    // (Courtois; Valverde, Rüdiger, Huijsen, Cucurella; Tchouaméni, Camavinga; Güler, Diomandé, Vinícius; Mbappé). Double pivot = Camavinga +
+    // Tchouaméni, Diomandé down the right (EFE), Güler behind Mbappé, Vinícius left. Subs: Bernardo for Güler and Dumfries for Diomandé (80'),
+    // Militão for Huijsen, Carreras for Cucurella and Espí for Mbappé (83'). Bellingham was not in the matchday squad.
+    "rm-sociedad-2026-12-02": {
+        formation: "4-2-3-1",
+        players: [
+            { name: "Courtois", number: 1, posClass: "pos-gk" },
+            { name: "Cucurella", number: 17, posClass: "pos-lb" },
+            { name: "Huijsen", number: 4, posClass: "pos-lcb" },
+            { name: "Rüdiger", number: 22, posClass: "pos-rcb" },
+            { name: "Valverde", number: 8, posClass: "pos-rb" },
+            { name: "Camavinga", number: 6, posClass: "pos-ldm" },
+            { name: "Tchouaméni", number: 14, posClass: "pos-rdm" },
+            { name: "Vinícius Jr", number: 7, posClass: "pos-lw" },
+            { name: "Güler", number: 15, posClass: "pos-cam" },
+            { name: "Diomandé", number: 25, posClass: "pos-rw" },
+            { name: "Mbappé", number: 10, posClass: "pos-st" }
+        ],
+        bench: [
+            { name: "Lunin", number: 13 },
+            { name: "Mestre", number: 26 },
+            { name: "Militão", number: 3 },
+            { name: "Trent", number: 12 },
+            { name: "Carreras", number: 18 },
+            { name: "Carlos Espí", number: 19 },
+            { name: "Bernardo Silva", number: 20 },
+            { name: "Brahim Díaz", number: 21 },
+            { name: "Mendy", number: 23 },
+            { name: "Dumfries", number: 24 },
+            { name: "Thiago", number: 27 }
+        ]
+    },
+
+    // Athletic Club 1-1 Real Madrid, La Liga Matchday 15, Dec 6 2026, San Mamés. XI + bench = realmadrid.com line-up page (Courtois; Valverde,
+    // Rüdiger, Huijsen, Cucurella; Tchouaméni, Camavinga; Güler, Bellingham, Diomandé; Vinícius). Mbappé started on the bench (muscle discomfort
+    // per reports) so Vinícius led the line; Güler on the left wing (realmadrid.com report), Diomandé right. Tchouaméni sent off 33'. Subs:
+    // Mbappé for Vinícius and Dumfries for Güler (71'), Espí for Diomandé (88').
+    "rm-athletic-2026-12-06": {
+        formation: "4-2-3-1",
+        players: [
+            { name: "Courtois", number: 1, posClass: "pos-gk" },
+            { name: "Cucurella", number: 17, posClass: "pos-lb" },
+            { name: "Huijsen", number: 4, posClass: "pos-lcb" },
+            { name: "Rüdiger", number: 22, posClass: "pos-rcb" },
+            { name: "Valverde", number: 8, posClass: "pos-rb" },
+            { name: "Camavinga", number: 6, posClass: "pos-ldm" },
+            { name: "Tchouaméni", number: 14, posClass: "pos-rdm" },
+            { name: "Güler", number: 15, posClass: "pos-lw" },
+            { name: "Bellingham", number: 5, posClass: "pos-cam" },
+            { name: "Diomandé", number: 25, posClass: "pos-rw" },
+            { name: "Vinícius Jr", number: 7, posClass: "pos-st" }
+        ],
+        bench: [
+            { name: "Lunin", number: 13 },
+            { name: "Militão", number: 3 },
+            { name: "Endrick", number: 9 },
+            { name: "Mbappé", number: 10 },
+            { name: "Trent", number: 12 },
+            { name: "Carreras", number: 18 },
+            { name: "Carlos Espí", number: 19 },
+            { name: "Bernardo Silva", number: 20 },
+            { name: "Brahim Díaz", number: 21 },
+            { name: "Mendy", number: 23 },
+            { name: "Dumfries", number: 24 },
+            { name: "Thiago", number: 27 }
+        ]
     }
 };
 
@@ -1225,6 +1306,31 @@ const RM_MATCH_INFO = {
             { minute: "69'", type: "goal", team: "rm", player: "Mbappé" },
             { minute: "89'", type: "red", team: "rm", player: "Bellingham" }
         ]
+    },
+    // Real Sociedad 0-4 Real Madrid, La Liga Matchday 23 (played early, Wed Dec 2 2026), Anoeta / Reale Arena, 19:00 CET = 18:00 UTC.
+    // Scorers per EFE / Real Sociedad's own report (Vinícius' goal is 77' there; AP and 101greatgoals say 76').
+    "rm-sociedad-2026-12-02": {
+        opponent: "Real Sociedad", isHome: false, rmScore: 4, oppScore: 0,
+        matchday: 23, venue: "Reale Arena (Anoeta), San Sebastián",
+        rawDate: "2026-12-02T18:00:00Z",
+        events: [
+            { minute: "51'", type: "goal", team: "rm", player: "Camavinga" },
+            { minute: "65'", type: "goal", team: "rm", player: "Rüdiger" },
+            { minute: "71'", type: "goal", team: "rm", player: "Güler" },
+            { minute: "77'", type: "goal", team: "rm", player: "Vinícius Jr" }
+        ]
+    },
+    // Athletic Club 1-1 Real Madrid, La Liga Matchday 15, Sun Dec 6 2026, San Mamés, 16:15 CET = 15:15 UTC.
+    // Tchouaméni: yellow upgraded to a straight red after a VAR review (33'). Laporte 51' (header from a corner; realmadrid.com says 50'), Huijsen 56'.
+    "rm-athletic-2026-12-06": {
+        opponent: "Athletic Club", isHome: false, rmScore: 1, oppScore: 1,
+        matchday: 15, venue: "San Mamés, Bilbao",
+        rawDate: "2026-12-06T15:15:00Z",
+        events: [
+            { minute: "33'", type: "red", team: "rm", player: "Tchouaméni" },
+            { minute: "51'", type: "goal", team: "opp", player: "Laporte" },
+            { minute: "56'", type: "goal", team: "rm", player: "Huijsen" }
+        ]
     }
 };
 
@@ -1244,21 +1350,22 @@ const RM_MATCH_INFO = {
    that's usually the easiest source). New scorer? Add a new line.
    ---------------------------------------------------------------------- */
 const RM_SQUAD_STATS = [
-    // Updated through Real Madrid 1-2 Alavés (Nov 28 2026). All competitions. Cross-checked against SoccerNews (La Liga, Nov 26) and UEFA.com (UCL, Nov 25); Alavés bumps added by hand from the match reports.
+    // Updated through Athletic Club 1-1 Real Madrid (Dec 6 2026). All competitions. Cross-checked against SoccerNews (La Liga, Nov 26) and UEFA.com (UCL, Nov 25); the Alavés, Sociedad and Athletic bumps were added by hand from the match reports.
     { player: "Kylian Mbappé", pos: "FW", goals: 20, assists: 4 }, // UCL: Inter (14'), Roma (25'), Leipzig (83'), AEK (78'), PSV x2 (64', 84'). La Liga: Sociedad x3, Málaga, Rayo x2 (14' pen, 90+1'), Elche (33'), Sevilla x2 (37', 63' pen), Barcelona x2 (41', 87'), Racing (11' pen), Valencia (75'), Alavés (69', his 14th in La Liga). Assists: 3 in La Liga per SoccerNews (incl. Espí's winner at Elche, Bellingham's equalizer vs Celta) + Güler's goal vs Leipzig in the UCL
     { player: "Jude Bellingham", pos: "MF", goals: 7, assists: 5 }, // Espanyol, Málaga, Rayo (35'), Racing (21'), AEK (32', backheel), Celta (66'), PSV (60', volley); assists: 3 in La Liga per SoccerNews (incl. the heel pass for Mbappé's 37' vs Sevilla) + the pass for Vinícius' goal vs PSV (87') + the lay-off for Mbappé's 69' goal vs Alavés
-    { player: "Arda Güler", pos: "MF", goals: 4, assists: 9 }, // goals vs Málaga, Sevilla (30'), Leipzig (52'), Valencia (36'); assists vs Espanyol, Rayo (Mbappé's 4th), two corners at Roma (Endrick 85', Rüdiger 90'), Bellingham at Racing (21'), Mbappé at Valencia (75'), then Valverde (49') and Mbappé (64') vs PSV. 4 in La Liga per SoccerNews + 5 in the UCL per UEFA (Roma x2, PSV x2 and one more, probably Leipzig's 43' rebound goal) = 9
-    { player: "Yan Diomandé", pos: "FW", goals: 4, assists: 4 }, // goals vs Villarreal (62'), Sevilla (82'), Leipzig (87'), Racing (36', volley); assists: Mbappé at Elche (33') and Roma (25'), Güler vs Sevilla (30'), Mbappé vs Leipzig (83')
+    { player: "Arda Güler", pos: "MF", goals: 5, assists: 12 }, // goals vs Málaga, Sevilla (30'), Leipzig (52'), Valencia (36'), Sociedad (71', free kick); Dec 2 at Sociedad: corner for Rüdiger (65') + pass for Vinícius (77'); Dec 6 at Athletic: cross for Huijsen's equalizer (56'); earlier: assists vs Espanyol, Rayo (Mbappé's 4th), two corners at Roma (Endrick 85', Rüdiger 90'), Bellingham at Racing (21'), Mbappé at Valencia (75'), then Valverde (49') and Mbappé (64') vs PSV. 4 in La Liga per SoccerNews + 5 in the UCL per UEFA (Roma x2, PSV x2 and one more, probably Leipzig's 43' rebound goal) = 9
+    { player: "Yan Diomandé", pos: "FW", goals: 4, assists: 5 }, // assist for Camavinga's goal at Sociedad (51'); goals vs Villarreal (62'), Sevilla (82'), Leipzig (87'), Racing (36', volley); assists: Mbappé at Elche (33') and Roma (25'), Güler vs Sevilla (30'), Mbappé vs Leipzig (83')
     { player: "Carlos Espí", pos: "FW", goals: 4, assists: 0 }, // Espanyol (90'), Elche (90+1'), Roma (83'), Celta (85' winner)
-    { player: "Vinícius Jr", pos: "FW", goals: 2, assists: 3 }, // goals vs Sociedad and PSV (87'); assists vs Málaga (Güler) and Rayo x2 (Carreras 17', Bellingham 35')
+    { player: "Vinícius Jr", pos: "FW", goals: 3, assists: 3 }, // goals vs Sociedad (Aug), PSV (87') and Sociedad (Dec 2, 77'); assists vs Málaga (Güler) and Rayo x2 (Carreras 17', Bellingham 35')
     { player: "Fede Valverde", pos: "MF", goals: 4, assists: 2 }, // goals vs Inter (23'), AEK (90+2' winner), Valencia (28'), PSV (49'); assists vs Sociedad and Villarreal (Diomandé)
     { player: "Álvaro Carreras", pos: "DF", goals: 1, assists: 0 }, // goal vs Rayo (17')
-    { player: "Antonio Rüdiger", pos: "DF", goals: 2, assists: 0 }, // header at Atlético (89'), winner at Roma (90')
+    { player: "Antonio Rüdiger", pos: "DF", goals: 3, assists: 0 }, // header at Atlético (89'), winner at Roma (90'), header at Sociedad (65')
     { player: "Endrick", pos: "FW", goals: 1, assists: 0 }, // header at Roma (85')
     { player: "Bernardo Silva", pos: "MF", goals: 1, assists: 1 }, // goal vs Leipzig (43'); cross for Rüdiger's goal at Atlético (89')
     { player: "Trent Alexander-Arnold", pos: "DF", goals: 0, assists: 1 }, // assist vs Málaga (30', to Mbappé)
     { player: "Brahim Díaz", pos: "MF", goals: 0, assists: 4 }, // all UCL (4 per UEFA): Mbappé vs Inter (14'), Diomandé vs Leipzig (87'), Valverde's winner at AEK (90+2') and Mbappé vs PSV (84')
-    { player: "Eduardo Camavinga", pos: "MF", goals: 0, assists: 1 }, // assist for Mbappé's winner at Barcelona (87')
+    { player: "Eduardo Camavinga", pos: "MF", goals: 1, assists: 1 }, // goal at Sociedad (51'); assist for Mbappé's winner at Barcelona (87')
+    { player: "Dean Huijsen", pos: "DF", goals: 1, assists: 0 }, // equalizer at Athletic (56')
     { player: "Marc Cucurella", pos: "DF", goals: 0, assists: 1 }, // cross for Bellingham's goal at AEK (32')
     { player: "Denzel Dumfries", pos: "DF", goals: 0, assists: 1 } // low cross for Mbappé's goal at AEK (78')
 ];
